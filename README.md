@@ -9,7 +9,7 @@ La IA en la oficina no falla por la tecnología, falla por la gobernanza. Ayudo 
 - **Divulgación:** publico casi a diario sobre IA aplicada, agentes y gobernanza, para profesionales de España y Europa.
 - **Formación:** imparto sesiones sobre IA en Madrid Innovation Lab.
 - **Diagnóstico de gobernanza:** reviso quién actúa, quién responde y qué norma aplica cuando un equipo delega trabajo en sistemas de IA.
-- **Trayectoria:** casi 24 años en publicidad en La Razón, coordinando la relación entre anunciantes, agencias y los departamentos comercial, producción y cierre. Diplomado en Magisterio, de ahí mi enfoque didáctico.
+- **Trayectoria:** casi 24 años en La Razón, hasta julio de 2022, como coordinador de publicidad: el enlace entre anunciantes, agencias y los departamentos comercial, producción y cierre. Diplomado en Magisterio, de ahí mi enfoque didáctico.
 
 ## Marcos de trabajo propios
 
